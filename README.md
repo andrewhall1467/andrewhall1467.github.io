@@ -23,7 +23,7 @@ The header and footer are repeated on each page, so a change to the menu or foot
 
 ## Still to fill in
 
-- Hidden boxes marked **PLACEHOLDER** (search the HTML for `PLACEHOLDER`; set `.placeholder` to `display: block` in styles.css to see them): the product area you own at Twilio with a few results, and a PM project card. Delete each box once it's filled.
+- Hidden boxes marked **PLACEHOLDER** (search the HTML for `PLACEHOLDER`; set `.placeholder` to `display: block` in styles.css to see them): an optional PM project card on `projects.html`. Delete each box once it's filled.
 - Files to add to `assets/` (missing images simply don't show):
   - `fetch.png`: Fetch app screenshot (Projects)
   - `vas.png`: VAS image, credit 3M (Projects)
